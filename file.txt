@@ -1,6 +1,7 @@
 SDET training 
 
 push new changes
+new branch is created
 
 This is line 1
 This is line 2
